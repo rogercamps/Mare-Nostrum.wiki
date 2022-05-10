@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Screen Shot 2022-05-09 at 23 37 57](https://user-images.githubusercontent.com/18482572/167563884-23f6b1f9-30d6-4011-ab7d-dd03d14c50cb.png)
+![Screen Shot 2022-05-10 at 11 06 32](https://user-images.githubusercontent.com/18482572/167693941-b2b54f82-db05-4438-93b5-cdbb67094a14.png)
 
 ## `Users`
 ***
@@ -8,17 +8,17 @@
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
 | user_name      | string    | not null, unique          |
-| email          | string    | not null, unique          |
 | hashedPassword | string    | not null                  |
 
-## `Photos`
+## `Posts`
 ***
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
 | photo_url   | text      | not null                  |
-| caption       | string    | not null                  |
+| caption     | string    | not null                  |
+| created_at  | timestamp | not null                  |
 * `userId` references `Users` table
 
 ## `Comments`
@@ -27,8 +27,9 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
-| photo_id    | integer   | not null                  |
+| post_id     | integer   | not null                  |
 | comment     | string    | not null                  |
+| created_at  | timestamp | not null                  |
 * `userId` references `Users` table
 
 ## `Likes`
