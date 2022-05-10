@@ -10,6 +10,16 @@
 | email          | string    | not null, unique          |
 | hashedPassword | string    | not null                  |
 
+## `Photos`
+***
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| photo_url   | text      | not null                  |
+| title       | string    | not null                  |
+* `userId` references `Users` table
+
 ## `Comments`
 ***
 | column name | data type | details                   |
@@ -20,12 +30,3 @@
 | comment     | string    | not null                  |
 * `userId` references `Users` table
 
-## `Photos`
-***
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| user_id     | integer   | not null, foreign key     |
-| photo_url   | text      | not null                  |
-| title       | string    | not null                  |
-* `userId` references `Users` table
