@@ -9,7 +9,7 @@
 ***
 
 ## Feed page:
-![Screen Shot 2022-05-09 at 22 50 08](https://user-images.githubusercontent.com/18482572/167557366-22a01ec6-1c03-4638-80a7-b60766ce38c6.png)
+![Image 5-10-22 at 08 48](https://user-images.githubusercontent.com/18482572/167670283-f22fd05e-5adf-4663-a749-13b27e75616b.jpg)
 
 ***
 
