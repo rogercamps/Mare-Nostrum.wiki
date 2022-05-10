@@ -17,7 +17,7 @@
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
 | photo_url   | text      | not null                  |
-| title       | string    | not null                  |
+| caption       | string    | not null                  |
 * `userId` references `Users` table
 
 ## `Comments`
