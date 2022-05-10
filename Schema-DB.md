@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Screen Shot 2022-05-09 at 23 28 09](https://user-images.githubusercontent.com/18482572/167562475-108e0013-a853-4150-ba24-adb09afd5267.png)
+![Screen Shot 2022-05-09 at 23 35 01](https://user-images.githubusercontent.com/18482572/167563382-1869f61a-c482-47b5-a741-30144c8f580b.png)
 
 ## `Users`
 ***
