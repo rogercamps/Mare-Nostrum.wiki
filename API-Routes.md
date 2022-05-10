@@ -25,10 +25,10 @@ Users can post, view, edit caption and delete their posts.
 # Comments
 ***
 Users can post, read, edit and delete comments
-- `GET /photos/:photo_id`: get all comments of a given photo
-- `POST /photos/:photo_id`: post comment in a photo
-- `PUT /photos/:photo_id`: edit photo comment
-- `DELETE /comments/:comment_id`: delete comment
+- `GET /photos/:photo_id/comments`: get all comments of a given photo
+- `POST /photos/:photo_id/comments`: post comment in a photo
+- `PUT /photos/:photo_id/comments/:comment_id`: edit photo comment
+- `DELETE /photos/:photo_id/comments/:comment_id`: delete comment
 
 
 
