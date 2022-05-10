@@ -31,3 +31,11 @@
 | comment     | string    | not null                  |
 * `userId` references `Users` table
 
+## `Likes`
+***
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| liked       | boolean   | not null                  |
+* `userId` references `Users` table
