@@ -16,18 +16,18 @@ Users can sign up, log in, or log in as demo user.
 # Posts
 ***
 Users can post, view, edit caption and delete their posts.
-- `GET /feed`: photos feed
+- `GET /feed`: posts feed
 - `GET /posts/:post_id`: view detailed page
-- `POST /posts`: post a photo
-- `PUT /posts/:post_id`: edit photo caption
-- `DELETE /posts/:post_id`: delete photo
+- `POST /posts`: create a post
+- `PUT /posts/:post_id`: edit post caption
+- `DELETE /posts/:post_id`: delete post
 
 # Comments
 ***
 Users can post, read, edit and delete comments
-- `GET /posts/:post_id/comments`: get all comments of a given photo
-- `POST /posts/:post_id/comments`: post comment in a photo
-- `PUT /posts/:post_id/comments/:comment_id`: edit photo comment
+- `GET /posts/:post_id/comments`: get all comments of a given post
+- `POST /posts/:post_id/comments`: create comment in a post
+- `PUT /posts/:post_id/comments/:comment_id`: edit post comment
 - `DELETE /posts/:post_id/comments/:comment_id`: delete comment
 
 
