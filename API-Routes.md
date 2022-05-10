@@ -16,8 +16,8 @@ Users can sign up, log in, or log in as demo user.
 # Posts / Photos
 ***
 Users can post, view, edit caption and delete their posts.
-- `GET /feed`: posts feed
-- `GET /photos/:photo_id`: post detailed page
+- `GET /feed`: photos feed
+- `GET /photos/:photo_id`: view detailed page
 - `POST /photos`: post a photo
 - `PUT /photos/:photo_id`: edit photo caption
 - `DELETE /photos/:photo_id`: delete photo
